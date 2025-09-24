@@ -1,0 +1,192 @@
+/* ::::CSS Sequence (7 Steps):::: */
+/* Step1: parentContainer */
+/* Step2: component */
+/* Step3: componentContainer */
+/* Step4: row */
+/* Step5: column */
+/* Step6: subColumn */
+/* Step7: contentContainer */
+
+/* step-1 parent container */
+/* :::For Parent Container CSS Properties are given in the Default CSS file::: */
+/* header{
+    background-color: rgb(210, 174, 243);
+} */
+
+/*.facilityCardMain{
+        
+    text-align: center;
+}*/
+
+/* step-2:components */
+.facility {
+    /*background-color: aqua;*/
+    padding: 3rem 0rem
+}
+
+/* Step3: componentContainer */
+.facilityContainer {
+    /*background-color: rgb(23, 89, 212);*/
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Step4: row-1 */
+.facilityBodyone {
+    /*background-color: crimson;*/
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0rem 2rem;
+}
+
+/* Step5: column-1*/
+.facilityBlockone {
+    /*background-color: rgb(35, 37, 32);*/
+
+
+}
+
+/* Step6: subColumn */
+.facilityBoxone {
+    /*background-color: rgb(153, 136, 67);*/
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Step7:contentContainer */
+.facilityBoxone figure {}
+
+.facilityBoxone figure img {
+    width: auto;
+    height: 4rem;
+}
+
+.facilityBoxone h2 {
+    font-family: var(--ffSecondary);
+    color: var(--darkColor);
+    font-size: 4.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0rem 0rem 2rem;
+}
+
+/* Step4: row-2 */
+.facilityBodytwo {
+    /* background-color:crimson; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 0rem 2rem;
+
+}
+
+/* Step5: column-1*/
+.facilityBlocktwo {
+    /* background-color:chartreuse; */
+
+}
+
+/* Step6: subColumn */
+.facilityBox {
+    /*background-color: gold;*/
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Step7:contentContainer */
+
+.facilityBox figure {}
+
+.facilityCardHeader {
+    text-align: center;
+}
+
+.facilityBox figure img {
+    width:auto;
+    height: 9.4rem;
+    margin: 1rem 1rem;
+
+}
+
+.facilityCardMain {
+    text-align: center;
+}
+
+.facilityBox h3 {
+    font-family: var(--ffPrimary);
+    color: var(--darkColor);
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 1rem 1rem;
+
+}
+
+.facilityBox p {
+    font-family: var(--ffPrimary);
+    font-size: 1.6rem;
+    color: var(--darkColor);
+    font-weight: 400;
+    margin: 1rem 0rem;
+}
+
+/* Step5: column-2*/
+.facilityBlockthree {
+    /*background-color: chartreuse;*/
+
+
+}
+
+/* Step6: subColumn */
+.facilityBox {}
+
+/* Step7:contentContainer */
+.facilityBox figure {}
+
+.facilityBox figure img {}
+
+.facilityBox h3 {}
+
+.facilityBox p {}
+
+/* Step5: column-3*/
+.facilityBlockfour {
+    /*background-color:chartreuse;*/
+
+}
+
+/* Step6: subColumn */
+.facilityBox {}
+
+/* Step7:contentContainer */
+.facilityBox figure {}
+
+.facilityBox figure img {}
+
+.facilityBox h3 {}
+
+.facilityBox p {}
+
+/* Step5: column-4*/
+.facilityBlockfive {
+    /* background-color:chartreuse; */
+}
+
+/* Step6: subColumn */
+.facilityBox {}
+
+/* Step7:contentContainer */
+.facilityBox figure {}
+
+.facilityBox figure img {}
+
+.facilityBox h3 {}
+
+.facilityBox p {}
